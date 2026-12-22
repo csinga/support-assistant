@@ -1,0 +1,71 @@
+{
+  "minimum_score": 0.27,
+  "minimum_margin": 0.075,
+  "articles": [
+    {
+      "id": "routes",
+      "questions": [
+        "how to find route history",
+        "trip playback",
+        "historique des trajets",
+        "revoir un trajet"
+      ],
+      "en": "Open Trips, select the vehicle and date, then choose Replay.",
+      "fr": "Ouvrez Trajets, sélectionnez le véhicule et la date, puis choisissez Relecture."
+    },
+    {
+      "id": "zones",
+      "questions": [
+        "create a geofence",
+        "add a zone",
+        "créer une zone",
+        "alerte géographique"
+      ],
+      "en": "Open Zones, draw a boundary, and select the entry or exit event.",
+      "fr": "Ouvrez Zones, tracez la limite et choisissez une alerte d’entrée ou de sortie."
+    },
+    {
+      "id": "reports",
+      "questions": [
+        "download fleet report",
+        "export data to csv",
+        "télécharger un rapport",
+        "exporter les données"
+      ],
+      "en": "Choose Reports, set a date range and export the table as CSV.",
+      "fr": "Choisissez Rapports, indiquez les dates et exportez le tableau au format CSV."
+    }
+  ],
+  "evaluation": [
+    {
+      "query": "Where is the route history?",
+      "language": "en",
+      "expected": "routes"
+    },
+    {
+      "query": "Comment revoir un trajet ?",
+      "language": "fr",
+      "expected": "routes"
+    },
+    {
+      "query": "How do I create a geofence?",
+      "language": "en",
+      "expected": "zones"
+    },
+    {
+      "query": "Télécharger un rapport CSV",
+      "language": "fr",
+      "expected": "reports"
+    },
+    {
+      "query": "Can I cancel a payment?",
+      "language": "en",
+      "expected": null
+    },
+    {
+      "query": "Quel est le tarif mensuel ?",
+      "language": "fr",
+      "expected": null
+    }
+  ]
+}

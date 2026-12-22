@@ -1,0 +1,36 @@
+{
+  "correct": 6,
+  "total": 6,
+  "answers": [
+    {
+      "article": "routes",
+      "score": 0.5201,
+      "answer": "Open Trips, select the vehicle and date, then choose Replay."
+    },
+    {
+      "article": "routes",
+      "score": 0.548,
+      "answer": "Ouvrez Trajets, sélectionnez le véhicule et la date, puis choisissez Relecture."
+    },
+    {
+      "article": "zones",
+      "score": 0.511,
+      "answer": "Open Zones, draw a boundary, and select the entry or exit event."
+    },
+    {
+      "article": "reports",
+      "score": 0.6043,
+      "answer": "Choisissez Rapports, indiquez les dates et exportez le tableau au format CSV."
+    },
+    {
+      "article": null,
+      "score": 0.1678,
+      "answer": "I could not confirm an answer. Please contact support."
+    },
+    {
+      "article": null,
+      "score": 0.0506,
+      "answer": "Je ne trouve pas de réponse fiable. Contactez le support."
+    }
+  ]
+}
